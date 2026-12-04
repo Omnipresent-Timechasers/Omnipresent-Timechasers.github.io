@@ -35,7 +35,7 @@
             <b>these are actual people.</b> by "crucifying" we only mean that we'll start creating
             crucimedia based off of them, <b>and <i>not</i> harming them in real life.</b>
             refer to
-            <a href="/rules#2-4a">rule 2-4a</a> for more information.
+            <a href="/rules#2-3a">rule 2-3a</a> for more information.
         </p>
     </div>
 
