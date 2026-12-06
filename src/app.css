@@ -1,0 +1,244 @@
+@import url('./styles/fonts.css');
+
+/* @import "./styles/debug.css"; */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+html {
+    font-optical-sizing: auto;
+    font-size: clamp(14px, calc(1.2vw + 10px), 25px);
+}
+
+body {
+    font-family: 'Inconsolata';
+    font-size: 1rem;
+    font-weight: 400;
+
+    line-height: 1.5;
+
+    background: black;
+    color: #bbb;
+}
+
+b,
+strong {
+    font-weight: 600;
+
+    color: #ddd;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+th {
+    color: #ddd;
+    font-weight: 400;
+}
+
+main {
+    min-height: 100vh;
+}
+
+::selection {
+    color: color-mix(in oklch, currentColor 60%, white);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+button {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+    font-size: inherit;
+    color: inherit;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.rounded {
+    border-radius: 2147483647px;
+}
+
+section {
+    padding: 6rem 4rem;
+}
+
+section:not(.disable-layout),
+.enable-layout {
+    position: relative;
+
+    max-height: none;
+
+    flex: none;
+
+    overflow: hidden;
+    gap: 1rem;
+}
+
+section.fixed-bg {
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+section.stretched {
+    min-height: calc(100vh);
+}
+
+@media (max-width: 768px) {
+    section {
+        padding: 3rem 2rem;
+    }
+}
+
+section:not(.disable-layout),
+section header:not(.disable-layout),
+.enable-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+}
+
+:root {
+    --anchor: #ffcb98;
+    --anchor-hover: #df7f18;
+}
+
+code:not(.plain),
+kbd:not(.plain) {
+    display: inline-block;
+    font-family: 'Inconsolata';
+    padding: 4px 8px;
+    border-radius: 5px;
+}
+
+code:not(.plain) {
+    background: rgb(20, 13, 0);
+    color: rgb(255, 220, 140);
+    padding: 2px 6px;
+}
+
+kbd:not(.plain) {
+    background: rgb(0, 18, 20);
+    color: rgb(140, 249, 255);
+    padding: 2px 6px;
+}
+
+kbd.plain {
+    display: inline-block;
+    font-family: 'Inconsolata';
+    color: #777;
+}
+
+kbd.plain::before {
+    content: '<';
+}
+
+kbd.plain::after {
+    content: '>';
+}
+
+a.-block-anchor,
+a.plain {
+    color: inherit;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+a:not(.-block-anchor):not(.plain) {
+    text-decoration: none;
+    display: inline-block;
+
+    color: var(--anchor);
+
+    transition: color 0.2s ease;
+}
+
+a:not(.-block-anchor):not(.plain):hover {
+    text-decoration: underline;
+    color: var(--anchor-hover);
+}
+
+.ipa,
+.ipa * {
+    color: var(--bright-purple);
+}
+
+.dim {
+    opacity: 0.6;
+}
+
+.stratum-convergence {
+    color: #84d4c1;
+}
+.stratum-trailblazers {
+    color: #557ae0;
+}
+.stratum-outskirts {
+    color: #ffa9cc;
+}
+.stratum-wanderers {
+    color: #ffd66f;
+}
+
+ul,
+ol {
+    margin: 0 1rem;
+    padding: 0;
+}
+
+li {
+    margin: 1rem 0.5rem;
+}
+
+ul.compact > li {
+    margin: 0.25rem 0.5rem;
+}
+
+ul ul,
+ol ol {
+    list-style-type: circle;
+    margin-top: 0.5rem;
+    margin-left: 1rem;
+}
+
+table,
+th,
+td {
+    align-self: flex-start;
+
+    text-align: center;
+    border-collapse: collapse;
+    padding: 0.25rem 0.75rem;
+    transition:
+        background-color 0.2s,
+        box-shadow 0.2s;
+    border: 2px solid rgba(255, 255, 255, 0.25);
+}
+
+th {
+    background: rgba(255, 255, 255, 0.1);
+    font-weight: 400;
+}
+
+blockquote {
+    padding: 0.5em 1em;
+    background: rgba(255, 255, 255, 0.05);
+    border-left: 3px solid var(--anchor);
+}
+
+.hoverable {
+    text-shadow: 0 0 20px rgb(0, 255, 255);
+    color: rgb(240, 255, 255);
+}
