@@ -7,7 +7,7 @@
 </script>
 
 <svelte:head>
-    <title>{status} Error | lanzoor.dev</title>
+    <title>{status} Error | otc</title>
 </svelte:head>
 
 {#if status === 404}

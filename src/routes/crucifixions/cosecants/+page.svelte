@@ -63,8 +63,8 @@
 
             <p>
                 most of Shitter's crimes have been clearly documented in the following document:
-                <Ia external href="https://www.lanzoor.dev/docs/shitter">
-                    www.lanzoor.dev/docs/shitter
+                <Ia external href="https://www.lapis-lanzuli.dev/docs/shitter">
+                    www.lapis-lanzuli.dev/docs/shitter
                 </Ia>
             </p>
         </li>
@@ -74,7 +74,7 @@
             <ul>
                 <li>
                     <b>Shitter Explained, For Real!!</b> by solva Z |
-                    <Ia external href="https://www.lanzoor.dev/docs/shitter">link</Ia>
+                    <Ia external href="https://www.lapis-lanzuli.dev/docs/shitter">link</Ia>
                 </li>
 
                 <li>
